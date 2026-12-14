@@ -1,0 +1,26 @@
+# --- Java / Spring Boot / Maven ---
+target/
+*.class
+*.jar
+*.war
+*.log
+
+# --- Angular / Node ---
+node_modules/
+dist/
+.angular/
+*.log
+
+# --- IDE ---
+.idea/
+.vscode/
+*.iml
+.DS_Store
+
+# --- Environnement / Secrets ---
+.env
+.env.local
+application-local.properties
+
+# --- Docker ---
+*.sql
